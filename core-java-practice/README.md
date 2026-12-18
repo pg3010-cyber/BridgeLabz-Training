@@ -1,14 +1,14 @@
-\# Core Java Practice
+# Core Java Practice
 
 
 
-\## Description
+## Description
 
 Practice programs written during the BridgeLabz training to learn core Java.
 
 
 
-\## Tech Stack
+## Tech Stack
 
 \- Language: Java
 
@@ -16,7 +16,7 @@ Practice programs written during the BridgeLabz training to learn core Java.
 
 
 
-\## Features
+## Features
 
 \- Basic Java programs
 
@@ -24,7 +24,7 @@ Practice programs written during the BridgeLabz training to learn core Java.
 
 
 
-\## How to Run
+## How to Run
 
 1\. Clone the repo
 
@@ -34,7 +34,7 @@ Practice programs written during the BridgeLabz training to learn core Java.
 
 
 
-\## Learning Outcome
+## Learning Outcome
 
 \- Learned Git branching and pull requests
 
