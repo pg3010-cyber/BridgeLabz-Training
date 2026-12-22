@@ -2,6 +2,12 @@ package com.capgemini.training.programmingelement;
 
 import java.util.Scanner;
 
+/**
+ * Calculates the average of three numbers entered by the user.
+ *
+ * @author Pari
+ * @since 22-12-2026
+ */
 public class AverageOfThree {
 
     public static void main(String[] args) {

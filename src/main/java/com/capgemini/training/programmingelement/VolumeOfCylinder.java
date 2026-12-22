@@ -1,6 +1,13 @@
 package com.capgemini.training.programmingelement;
+
 import java.util.Scanner;
 
+/**
+ * Calculates the volume of a cylinder from its radius and height.
+ *
+ * @author Pari
+ * @since 22-12-2026
+ */
 public class VolumeOfCylinder {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);

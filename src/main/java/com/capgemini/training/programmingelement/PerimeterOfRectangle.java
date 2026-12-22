@@ -1,6 +1,13 @@
 package com.capgemini.training.programmingelement;
+
 import java.util.Scanner;
 
+/**
+ * Calculates the perimeter of a rectangle from its length and width.
+ *
+ * @author Pari
+ * @since 22-12-2026
+ */
 public class PerimeterOfRectangle {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
