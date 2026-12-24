@@ -1,4 +1,4 @@
-package com.capgemini.training.programmingelement;
+package com.capgemini.training.practiceproblem;
 
 /**
  * Prints a welcome message to the screen.
